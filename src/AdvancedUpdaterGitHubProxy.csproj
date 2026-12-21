@@ -35,7 +35,7 @@
     <PackageReference Include="Serilog.Extensions.Hosting" Version="11.0.1" />
     <PackageReference Include="Serilog.Sinks.Console" Version="6.1.2" />
     <PackageReference Include="Serilog.Sinks.File" Version="8.0.0" />
-    <PackageReference Include="System.Runtime.Caching" Version="11.0.0" />
+    <PackageReference Include="System.Runtime.Caching" Version="11.0.1" />
 
     <PackageReference Include="Microsoft.Net.Compilers.Toolset" Version="5.13.0">
       <PrivateAssets>all</PrivateAssets>
